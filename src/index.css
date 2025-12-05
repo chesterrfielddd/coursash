@@ -1,68 +1,24 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: 'TT-Chocolates';
-  src: url('./assets/fonts/TT\ Chocolates\ Trial\ Regular.woff2') format('woff2');
+  font-family: 'Gothic60';
+  src: url('./assets/fonts/Gothic60-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'TT-Chocolates';
-  src: url('./assets/fonts/TT\ Chocolates\ Trial\ DemiBold.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'TT-Chocolates';
-  src: url('./assets/fonts/TT\ Chocolates\ Trial\ Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'TT-Norms';
-  src: url('./assets/fonts/TTNormsPro-Normal.woff2') format('woff2');
+  font-family: 'LTSuperior';
+  src: url('./assets/fonts/LTSuperior-Regular.woff2') format('woff2');
   font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'TT-Norms';
-  src: url('./assets/fonts/TTNormsPro-Medium.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'TT-Norms';
-  src: url('./assets/fonts/TTNormsPro-DemiBold.woff2') format('woff2');
-  font-weight: 600;
   font-style: normal;
 }
 
 * {
-  font-family: 'TT-Norms';
+  font-family: 'LTSuperior';
   font-weight: 400;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'TT-Chocolates';
-  font-weight: 600;
-}
-
-.header-normal {
-  font-family: 'TT-Chocolates';
-  font-weight: 400;
-}
-
-.header-semibold {
-  font-family: 'TT-Chocolates';
-  font-weight: 600;
-}
-
-.header-bold {
-  font-family: 'TT-Chocolates';
-  font-weight: 700;
+  font-family: 'Gothic60';
 }
