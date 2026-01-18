@@ -10,7 +10,7 @@ import type { IPoints } from "../models/points";
 
 const initialPoints: IPoints = {
   a_line: 0,
-  ball_gown: 0,
+  ball_grown: 0,
   mermaid: 0,
   sheath: 0,
   off_shoulder: 0,

@@ -1,6 +1,6 @@
 export interface IPoints {
   a_line: number;
-  ball_gown: number;
+  ball_grown: number;
   mermaid: number;
   sheath: number;
   off_shoulder: number;
