@@ -1,5 +1,7 @@
+import type { IQuestion } from "../models/question";
+
 // data/quizQuestions.js - Вопросы теста
-export const questions = [
+export const questions: Partial<IQuestion>[] = [
   {
     id: 1,
     text: "Какой стиль у вашей свадьбы?",

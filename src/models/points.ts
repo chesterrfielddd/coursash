@@ -9,4 +9,13 @@ export interface IPoints {
   corset: number;
   short: number;
   long_sleeve: number;
+
+  convertible: number;
+  vintage: number;
+  unique: number;
+  versatile: number;
+  minimal: number;
+  column: number;
+  trumpet: number;
+  empire: number;
 }
