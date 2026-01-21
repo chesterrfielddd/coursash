@@ -11,7 +11,7 @@ export async function getWinner(points: IPoints, budget: number): Promise<IRespo
       body: JSON.stringify({
         scores: {
           "a_line": points.a_line,
-          "ball_grown": points.ball_gown,
+          "ball_grown": points.ball_grown,
           "mermaid": points.mermaid,
           "sheath": points.sheath,
           "slit": points.slit,
